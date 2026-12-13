@@ -1,0 +1,3559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>research, fellowship and jobs</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: #0A1128;
+  }
+  .merged-shell { padding: 24px 16px 40px; }
+  .merged-title { max-width: 1440px; margin: 0 auto 24px; padding: 24px 16px; text-align: center; color: #fff; }
+  .merged-title h1 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 44px); color: #3A9AD9; }
+  .merged-title p { margin: 0 auto; max-width: 920px; color: #8FA3C7; line-height: 1.6; }
+  .source-divider { max-width: 1440px; margin: 28px auto 18px; padding: 12px 16px; border: 1px solid rgba(58,154,217,0.2); border-radius: 14px; background: rgba(15,28,63,0.5); color: #fff; }
+  .source-divider strong { display: block; color: #3A9AD9; margin-bottom: 4px; }
+  .source-divider span { color: #8FA3C7; font-size: 12px; }
+  .hero-badge, .hero-title, .hero-pills, .section-label, .category-divider, .info-card h3 {
+    display: none;
+  }
+  .merged-title p, .hero-subtitle, .source-divider, .footer {
+    display: none;
+  }
+</style>
+<style>
+:root {
+    --bg-dark: #0A1128;
+    --card-dark: #0F1C3F;
+    --accent-blue: #3A9AD9;
+    --text-light: #FFFFFF;
+    --text-muted: #8FA3C7;
+    --border-color: rgba(58, 154, 217, 0.2);
+    --hover-blue: #172A5A;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.6;
+    padding: 2rem 1rem;
+  }
+
+  .container { max-width: 1300px; margin: 0 auto; }
+
+  /* HERO */
+  .hero {
+    text-align: center;
+    padding: 3rem 1.5rem 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(58, 154, 217, 0.12);
+    color: var(--accent-blue);
+    border: 1px solid rgba(58, 154, 217, 0.3);
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.3rem 1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+
+  .hero-title {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    color: var(--accent-blue);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .hero-subtitle {
+    color: var(--text-muted);
+    font-size: clamp(0.95rem, 2.2vw, 1.1rem);
+    font-weight: 400;
+    max-width: 860px;
+    margin: 0 auto 1.5rem;
+  }
+
+  .hero-pills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .hero-pill {
+    background: rgba(58, 154, 217, 0.08);
+    border: 1px solid rgba(58, 154, 217, 0.22);
+    color: #A3D3F5;
+    font-size: 0.76rem;
+    padding: 0.28rem 0.8rem;
+    border-radius: 20px;
+  }
+
+  /* SECTION LABEL */
+  .section-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--accent-blue);
+    margin: 2rem 0 0.6rem 0.25rem;
+  }
+
+  /* CAT DIVIDER */
+  .category-divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 2rem 0 0.8rem;
+  }
+
+  .category-divider span {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--accent-blue);
+    white-space: nowrap;
+    padding: 0.3rem 0.9rem;
+    background: rgba(58,154,217,0.1);
+    border: 1px solid rgba(58,154,217,0.25);
+    border-radius: 20px;
+  }
+
+  .category-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border-color);
+  }
+
+  /* TABLE */
+  .table-wrapper {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    background: var(--card-dark);
+    box-shadow: 0 4px 32px rgba(0,0,0,0.45);
+    margin-bottom: 1.5rem;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1060px;
+  }
+
+  thead tr {
+    background-color: #070D1F;
+    border-bottom: 2px solid var(--border-color);
+  }
+
+  thead th {
+    color: var(--accent-blue);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    padding: 1.1rem 1rem;
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  tbody tr {
+    border-bottom: 1px solid var(--border-color);
+    transition: background 0.2s ease;
+  }
+
+  tbody tr:last-child { border-bottom: none; }
+  tbody tr:hover { background-color: var(--hover-blue); }
+
+  tbody td {
+    padding: 1.05rem 1rem;
+    font-size: 0.86rem;
+    vertical-align: top;
+  }
+
+  .inst-name {
+    font-weight: 700;
+    color: var(--text-light);
+    font-size: 0.94rem;
+    line-height: 1.3;
+  }
+
+  .inst-city {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 0.12rem;
+  }
+
+  .inst-type {
+    font-size: 0.68rem;
+    color: var(--accent-blue);
+    background: rgba(58,154,217,0.1);
+    border-radius: 3px;
+    padding: 0.1rem 0.4rem;
+    margin-top: 0.25rem;
+    display: inline-block;
+  }
+
+  .tag {
+    display: inline-block;
+    background: rgba(58,154,217,0.10);
+    color: #A3D3F5;
+    border: 1px solid rgba(58,154,217,0.22);
+    border-radius: 4px;
+    font-size: 0.72rem;
+    padding: 0.14rem 0.46rem;
+    margin: 0.14rem 0.1rem 0 0;
+    white-space: nowrap;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 0.24rem 0.58rem;
+    border-radius: 4px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .badge-yes     { background: rgba(46,204,113,0.15); color: #2ecc71; }
+  .badge-partial { background: rgba(241,196,15,0.15);  color: #f1c40f; }
+  .badge-no      { background: rgba(231,76,60,0.15);   color: #e74c3c; }
+
+  .stipend {
+    font-weight: 700;
+    color: var(--text-light);
+    font-size: 0.9rem;
+  }
+
+  .stip-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    margin-top: 0.1rem;
+  }
+
+  .route-note {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  .route-note strong {
+    color: var(--text-light);
+    display: block;
+    margin-bottom: 0.2rem;
+    font-size: 0.83rem;
+  }
+
+  .link-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    min-width: 148px;
+  }
+
+  .link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    color: var(--accent-blue);
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 0.24rem 0.52rem;
+    border-radius: 4px;
+    background: rgba(58,154,217,0.06);
+    border: 1px solid rgba(58,154,217,0.2);
+    transition: all 0.15s ease;
+    width: 100%;
+  }
+
+  .link-btn:hover {
+    background: var(--accent-blue);
+    color: var(--bg-dark);
+  }
+
+  /* BOTTOM GRID */
+  .bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  @media (max-width: 768px) {
+    .bottom-grid { grid-template-columns: 1fr; }
+  }
+
+  .info-card {
+    background: var(--card-dark);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+  }
+
+  .info-card h3 {
+    font-size: 1.05rem;
+    color: var(--accent-blue);
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.6rem;
+  }
+
+  .portal-list { list-style: none; }
+
+  .portal-item {
+    margin-bottom: 0.85rem;
+    font-size: 0.86rem;
+  }
+
+  .portal-item strong {
+    color: var(--text-light);
+    display: block;
+    margin-bottom: 0.1rem;
+  }
+
+  .portal-item a {
+    color: var(--accent-blue);
+    text-decoration: none;
+    font-size: 0.8rem;
+    word-break: break-all;
+  }
+
+  .portal-item a:hover { text-decoration: underline; }
+
+  .tip-item {
+    background: rgba(58,154,217,0.05);
+    border-left: 3px solid var(--accent-blue);
+    padding: 0.75rem 1rem;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 0.85rem;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+  }
+
+  .tip-item strong {
+    color: var(--text-light);
+    display: block;
+    margin-bottom: 0.2rem;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 2.5rem 1.5rem 1rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-color);
+    margin-top: 1.5rem;
+  }
+
+  .footer strong { color: var(--accent-blue); }
+</style>
+<style>
+:root {
+    --bg-dark: #0A1128;
+    --card-dark: #0F1C3F;
+    --accent-blue: #3A9AD9;
+    --text-light: #FFFFFF;
+    --text-muted: #8FA3C7;
+    --border-color: rgba(58, 154, 217, 0.2);
+    --hover-blue: #172A5A;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.6;
+    padding: 2rem 1rem;
+  }
+
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+
+  .hero {
+    text-align: center;
+    padding: 3rem 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(58, 154, 217, 0.12);
+    color: var(--accent-blue);
+    border: 1px solid rgba(58, 154, 217, 0.3);
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.3rem 1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+
+  .hero-title {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    color: var(--accent-blue);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+
+  .hero-subtitle {
+    color: var(--text-muted);
+    font-size: clamp(0.95rem, 2.2vw, 1.15rem);
+    font-weight: 400;
+    max-width: 820px;
+    margin: 0 auto 1.5rem;
+  }
+
+  .hero-pills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .hero-pill {
+    background: rgba(58, 154, 217, 0.08);
+    border: 1px solid rgba(58, 154, 217, 0.22);
+    color: #A3D3F5;
+    font-size: 0.78rem;
+    padding: 0.3rem 0.85rem;
+    border-radius: 20px;
+  }
+
+  /* ── SECTION LABEL ── */
+  .section-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--accent-blue);
+    margin-bottom: 0.75rem;
+    padding-left: 0.25rem;
+  }
+
+  /* ── MASTER REFERENCE TABLE ── */
+  .table-wrapper {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    background: var(--card-dark);
+    box-shadow: 0 4px 32px rgba(0, 0, 0, 0.45);
+    margin-bottom: 2.5rem;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1020px;
+  }
+
+  thead tr {
+    background-color: #070D1F;
+    border-bottom: 2px solid var(--border-color);
+  }
+
+  thead th {
+    color: var(--accent-blue);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    padding: 1.2rem 1rem;
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  tbody tr {
+    border-bottom: 1px solid var(--border-color);
+    transition: background 0.2s ease;
+  }
+
+  tbody tr:last-child { border-bottom: none; }
+
+  tbody tr:hover { background-color: var(--hover-blue); }
+
+  tbody td {
+    padding: 1.1rem 1rem;
+    font-size: 0.86rem;
+    vertical-align: top;
+  }
+
+  .inst-name {
+    font-weight: 700;
+    color: var(--text-light);
+    font-size: 0.95rem;
+    line-height: 1.3;
+  }
+
+  .inst-city {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 0.15rem;
+  }
+
+  .inst-type {
+    font-size: 0.7rem;
+    color: var(--accent-blue);
+    background: rgba(58,154,217,0.1);
+    border-radius: 3px;
+    padding: 0.1rem 0.4rem;
+    margin-top: 0.25rem;
+    display: inline-block;
+  }
+
+  .tag {
+    display: inline-block;
+    background: rgba(58, 154, 217, 0.10);
+    color: #A3D3F5;
+    border: 1px solid rgba(58, 154, 217, 0.22);
+    border-radius: 4px;
+    font-size: 0.72rem;
+    padding: 0.14rem 0.48rem;
+    margin: 0.15rem 0.1rem 0 0;
+    white-space: nowrap;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .badge-yes     { background: rgba(46, 204, 113, 0.15); color: #2ecc71; }
+  .badge-partial { background: rgba(241, 196, 15, 0.15); color: #f1c40f; }
+
+  .stipend {
+    font-weight: 700;
+    color: var(--text-light);
+    font-size: 0.9rem;
+  }
+
+  .stip-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    margin-top: 0.1rem;
+  }
+
+  .route-note {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  .route-note strong {
+    color: var(--text-light);
+    display: block;
+    margin-bottom: 0.2rem;
+    font-size: 0.83rem;
+  }
+
+  .link-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.32rem;
+    min-width: 148px;
+  }
+
+  .link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    color: var(--accent-blue);
+    font-size: 0.76rem;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 0.25rem 0.55rem;
+    border-radius: 4px;
+    background: rgba(58, 154, 217, 0.06);
+    border: 1px solid rgba(58, 154, 217, 0.2);
+    transition: all 0.15s ease;
+    width: 100%;
+  }
+
+  .link-btn:hover {
+    background: var(--accent-blue);
+    color: var(--bg-dark);
+  }
+
+  /* ── BOTTOM MODULE GRID ── */
+  .bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  @media (max-width: 768px) {
+    .bottom-grid { grid-template-columns: 1fr; }
+  }
+
+  .info-card {
+    background: var(--card-dark);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+  }
+
+  .info-card h3 {
+    font-size: 1.05rem;
+    color: var(--accent-blue);
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.6rem;
+  }
+
+  .portal-list { list-style: none; }
+
+  .portal-item {
+    margin-bottom: 0.9rem;
+    font-size: 0.86rem;
+  }
+
+  .portal-item strong {
+    color: var(--text-light);
+    display: block;
+    margin-bottom: 0.1rem;
+  }
+
+  .portal-item a {
+    color: var(--accent-blue);
+    text-decoration: none;
+    font-size: 0.8rem;
+    word-break: break-all;
+  }
+
+  .portal-item a:hover { text-decoration: underline; }
+
+  .tip-item {
+    background: rgba(58, 154, 217, 0.05);
+    border-left: 3px solid var(--accent-blue);
+    padding: 0.8rem 1rem;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 0.85rem;
+    font-size: 0.83rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+  }
+
+  .tip-item strong {
+    color: var(--text-light);
+    display: block;
+    margin-bottom: 0.25rem;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 2.5rem 1.5rem 1rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-color);
+    margin-top: 1.5rem;
+  }
+
+  .footer strong { color: var(--accent-blue); }
+</style>
+<style>
+:root {
+    --bg-dark: #0A1128;
+    --card-dark: #0F1C3F;
+    --accent-blue: #3A9AD9;
+    --text-light: #FFFFFF;
+    --text-muted: #8FA3C7;
+    --border-color: rgba(58, 154, 217, 0.2);
+    --hover-blue: #172A5A;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.6;
+    padding: 2rem 1rem;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  /* ── HEADER DEEP BLUE BACKGROUND (AS PER IMAGE) ── */
+  .hero {
+    text-align: center;
+    padding: 3rem 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  
+  .hero-title {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    color: var(--accent-blue);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+
+  .hero-subtitle {
+    color: var(--text-muted);
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    font-weight: 400;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  /* ── MASTER REFERENCE TABLE ── */
+  .table-wrapper {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    background: var(--card-dark);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+    margin-bottom: 2.5rem;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 950px;
+  }
+
+  thead tr {
+    background-color: #070D1F;
+    border-bottom: 2px solid var(--border-color);
+  }
+
+  thead th {
+    color: var(--accent-blue);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 1.2rem 1rem;
+    text-align: left;
+  }
+
+  tbody tr {
+    border-bottom: 1px solid var(--border-color);
+    transition: background 0.2s ease;
+  }
+
+  tbody tr:last-child {
+    border-bottom: none;
+  }
+
+  tbody tr:hover {
+    background-color: var(--hover-blue);
+  }
+
+  tbody td {
+    padding: 1.1rem 1rem;
+    font-size: 0.88rem;
+    vertical-align: top;
+  }
+
+  .inst-name {
+    font-weight: 700;
+    color: var(--text-light);
+    font-size: 0.95rem;
+  }
+
+  .inst-city {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: 0.15rem;
+  }
+
+  /* TAGS & BADGES */
+  .tag {
+    display: inline-block;
+    background: rgba(58, 154, 217, 0.12);
+    color: #A3D3F5;
+    border: 1px solid rgba(58, 154, 217, 0.25);
+    border-radius: 4px;
+    font-size: 0.75rem;
+    padding: 0.15rem 0.5rem;
+    margin: 0.15rem 0.15rem 0 0;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+  .badge-yes { background: rgba(46, 204, 113, 0.15); color: #2ecc71; }
+  .badge-partial { background: rgba(241, 196, 15, 0.15); color: #f1c40f; }
+
+  .stipend {
+    font-weight: 600;
+    color: var(--text-light);
+  }
+
+  /* ACTIONABLE LINKS IN TABLE */
+  .link-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    min-width: 140px;
+  }
+
+  .link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    color: var(--accent-blue);
+    font-size: 0.78rem;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    background: rgba(58, 154, 217, 0.06);
+    border: 1px solid rgba(58, 154, 217, 0.2);
+    transition: all 0.15s ease;
+    width: 100%;
+  }
+  
+  .link-btn:hover {
+    background: var(--accent-blue);
+    color: var(--bg-dark);
+  }
+
+  /* ── EXTERNAL JOB PORTALS & PRO-TIPS SPLIT ROW ── */
+  .bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  @media (max-width: 768px) {
+    .bottom-grid { grid-template-columns: 1fr; }
+  }
+
+  .info-card {
+    background: var(--card-dark);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+  }
+
+  .info-card h3 {
+    font-size: 1.2rem;
+    color: var(--accent-blue);
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+  }
+
+  .portal-list {
+    list-style: none;
+  }
+
+  .portal-item {
+    margin-bottom: 0.85rem;
+    font-size: 0.88rem;
+  }
+
+  .portal-item strong {
+    color: var(--text-light);
+    display: block;
+  }
+
+  .portal-item a {
+    color: var(--accent-blue);
+    text-decoration: none;
+    font-size: 0.82rem;
+    word-break: break-all;
+  }
+
+  .portal-item a:hover { text-decoration: underline; }
+
+  .tip-item {
+    background: rgba(58, 154, 217, 0.05);
+    border-left: 3px solid var(--accent-blue);
+    padding: 0.75rem 1rem;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 0.75rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+
+  .tip-item strong {
+    color: var(--text-light);
+  }
+
+  .footer {
+    text-align: center;
+    padding: 3rem 1.5rem 1rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-color);
+    margin-top: 3rem;
+  }
+</style>
+<style>
+  .private-guide-table table {
+    table-layout: fixed;
+  }
+
+  .private-guide-table th,
+  .private-guide-table td {
+    overflow-wrap: anywhere;
+  }
+
+  .private-guide-table th {
+    white-space: normal;
+  }
+
+  .private-guide-table .tag,
+  .private-guide-table .badge {
+    white-space: normal;
+  }
+
+  @media (max-width: 1200px) {
+    body {
+      padding: 1.25rem 0.75rem;
+    }
+
+    .merged-shell {
+      padding: 16px 8px 24px;
+    }
+
+    .merged-title {
+      padding: 16px 8px;
+      margin-bottom: 12px;
+    }
+
+    .merged-title h1 {
+      font-size: clamp(24px, 7vw, 36px);
+      overflow-wrap: anywhere;
+    }
+
+    .table-wrapper {
+      overflow: visible;
+      border: 0;
+      background: transparent;
+      box-shadow: none;
+    }
+
+    table {
+      display: block;
+      width: 100%;
+      min-width: 0;
+    }
+
+    thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    tbody {
+      display: grid;
+      gap: 12px;
+    }
+
+    tbody tr {
+      display: block;
+      min-width: 0;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      background: var(--card-dark);
+    }
+
+    tbody td {
+      display: grid;
+      grid-template-columns: minmax(100px, 30%) minmax(0, 1fr);
+      gap: 8px;
+      min-width: 0;
+      padding: 0.75rem;
+      overflow-wrap: anywhere;
+    }
+
+    tbody td::before {
+      content: attr(data-label);
+      color: var(--accent-blue);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .link-group {
+      min-width: 0;
+    }
+
+    .link-btn {
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+
+    .tag,
+    .badge {
+      white-space: normal;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="merged-shell">
+    <header class="merged-title">
+      <h1>research, fellowship and jobs</h1>
+      <p>All three source files are combined here into one standalone HTML file. Every table, text entry, and external link has been kept.</p>
+    </header>
+    <section>
+      <div class="container">
+      
+        <header class="hero">
+          <div class="hero-badge">🇮🇳 All Institute Types · India · 2025–26 · Vol. 3</div>
+          <div class="hero-title">🎓 India PhD Admissions — Complete Reference Guide</div>
+          <p class="hero-subtitle">
+            All institutions not covered in Vol. 1 &amp; 2 — Central Universities, NITs, more IITs, AIIMS &amp; Medical Universities,
+            Agriculture Universities, State Universities, NLUs, Management Institutes, Specialized Institutes, and more.
+          </p>
+          <div class="hero-pills">
+            <span class="hero-pill">🏛️ Central Universities</span>
+            <span class="hero-pill">🔩 NITs</span>
+            <span class="hero-pill">🏥 AIIMS &amp; Medical</span>
+            <span class="hero-pill">🌾 Agriculture Univ.</span>
+            <span class="hero-pill">⚖️ NLUs</span>
+            <span class="hero-pill">📊 IIMs &amp; Management</span>
+            <span class="hero-pill">🏫 State Universities</span>
+            <span class="hero-pill">🔬 Specialized Institutes</span>
+          </div>
+        </header>
+      
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- 1. CENTRAL UNIVERSITIES -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="category-divider"><span>🏛️ Central Universities</span></div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Institute &amp; Location</th>
+                <th>Key PhD Disciplines</th>
+                <th>Stipend / Fellowship</th>
+                <th>Admission Route</th>
+                <th>Official Links</th>
+              </tr>
+            </thead>
+            <tbody>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">University of Delhi (DU)</div>
+                  <div class="inst-city">New Delhi</div>
+                  <div class="inst-type">Central University</div>
+                </td>
+                <td>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Botany</span>
+                  <span class="tag">Zoology</span>
+                  <span class="tag">Genetics</span>
+                  <span class="tag">Microbiology</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Mathematics</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">History</span>
+                  <span class="tag">Economics</span>
+                  <span class="tag">Political Science</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">UGC JRF / SRF</div>
+                </td>
+                <td class="route-note">
+                  <strong>CUET-PhD + Department Interview</strong>
+                  DU uses CUET-PhD scores (NTA-conducted) along with departmental written test and interview. UGC-NET/JRF exempts from written test.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.du.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://admission.uod.ac.in/" class="link-btn" target="_blank">🎓 Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Jawaharlal Nehru University (JNU)</div>
+                  <div class="inst-city">New Delhi</div>
+                  <div class="inst-type">Central University</div>
+                </td>
+                <td>
+                  <span class="tag">Life Sciences</span>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Environmental Sciences</span>
+                  <span class="tag">Social Sciences</span>
+                  <span class="tag">International Relations</span>
+                  <span class="tag">Computational Sciences</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">UGC JRF / Inst. Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>JNUEE / CUET-PhD</strong>
+                  JNU conducts its own entrance or accepts CUET-PhD, followed by a viva-voce. NET/JRF holders get direct interview call.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.jnu.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://jnuee.jnu.ac.in/JNU_Admissions_2026.html?mode=light" class="link-btn" target="_blank">🎓 PhD Info</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Banaras Hindu University (BHU)</div>
+                  <div class="inst-city">Varanasi, Uttar Pradesh</div>
+                  <div class="inst-type">Central University</div>
+                </td>
+                <td>
+                  <span class="tag">Botany</span>
+                  <span class="tag">Zoology</span>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Sanskrit</span>
+                  <span class="tag">History</span>
+                  <span class="tag">Agriculture</span>
+                  <span class="tag">Medicine (IMS-BHU)</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">UGC JRF / NET</div>
+                </td>
+                <td class="route-note">
+                  <strong>BHU-RET (Research Entrance Test)</strong>
+                  BHU conducts RET each year. NET/JRF holders can directly appear for interview without written test.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://bhu.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://bhuonline.in/" class="link-btn" target="_blank">🎓 BHU Online Admission</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Hyderabad Central University (UoH)</div>
+                  <div class="inst-city">Hyderabad, Telangana</div>
+                  <div class="inst-type">Central University</div>
+                </td>
+                <td>
+                  <span class="tag">Life Sciences</span>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Plant Sciences</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Mathematics</span>
+                  <span class="tag">Computer &amp; Information Sciences</span>
+                  <span class="tag">Humanities</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">JRF / Inst. Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>CUET-PhD / UoH Entrance</strong>
+                  UoH accepts CUET-PhD and its own written test + interview. NET/JRF holders get direct interview.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://uohyd.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://acad.uohyd.ac.in/Res25phd.html" class="link-btn" target="_blank">🎓 PhD Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Aligarh Muslim University (AMU)</div>
+                  <div class="inst-city">Aligarh, Uttar Pradesh</div>
+                  <div class="inst-type">Central University</div>
+                </td>
+                <td>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Zoology</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Medicine</span>
+                  <span class="tag">Law</span>
+                  <span class="tag">Social Sciences</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">UGC JRF / NET</div>
+                </td>
+                <td class="route-note">
+                  <strong>AMU Entrance Test + Interview</strong>
+                  AMU runs its own PhD entrance per department. NET/JRF qualifiers get relaxation/direct viva.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.amu.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.amu.ac.in/admission" class="link-btn" target="_blank">🎓 Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Jamia Millia Islamia (JMI)</div>
+                  <div class="inst-city">New Delhi</div>
+                  <div class="inst-type">Central University</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Social Work</span>
+                  <span class="tag">Education</span>
+                  <span class="tag">Engineering</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">JRF / Institute Grant</div>
+                </td>
+                <td class="route-note">
+                  <strong>JMI PhD Entrance / CUET-PhD</strong>
+                  Department-wise written test and interview. NET-qualified candidates get direct interview eligibility.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.jmi.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://admission.jmi.ac.in/index.php/" class="link-btn" target="_blank">🎓 Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Jadavpur University</div>
+                  <div class="inst-city">Kolkata, West Bengal</div>
+                  <div class="inst-type">State University (State Aided)</div>
+                </td>
+                <td>
+                  <span class="tag">Chemical Engineering</span>
+                  <span class="tag">Pharmaceutical Science</span>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Mathematics</span>
+                  <span class="tag">Social Sciences</span>
+                </td>
+                <td>
+                  <span class="stipend">₹28k–₹35k</span>
+                  <div class="stip-label">UGC / CSIR / GATE JRF</div>
+                </td>
+                <td class="route-note">
+                  <strong>JU PhD Entrance Test + PI Interview</strong>
+                  Department-level entrance. GATE/NET/JRF qualifiers often receive direct interview. Strong research output university.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.jaduniv.edu.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://jaduniv.edu.in/form.php" class="link-btn" target="_blank">🎓 Admission Forms</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">University of Allahabad</div>
+                  <div class="inst-city">Prayagraj, Uttar Pradesh</div>
+                  <div class="inst-type">Central University</div>
+                </td>
+                <td>
+                  <span class="tag">Botany</span>
+                  <span class="tag">Zoology</span>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Mathematics</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Psychology</span>
+                  <span class="tag">History</span>
+                  <span class="tag">Philosophy</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">UGC JRF / NET</div>
+                </td>
+                <td class="route-note">
+                  <strong>AU-RET (Research Entrance Test)</strong>
+                  University of Allahabad conducts its own RET per department. NET/JRF holders are eligible for direct viva-voce. One of India's oldest and most prestigious universities.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.allduniv.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.allduniv.ac.in/admission" class="link-btn" target="_blank">🎓 Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Pondicherry University</div>
+                  <div class="inst-city">Puducherry</div>
+                  <div class="inst-type">Central University</div>
+                </td>
+                <td>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Marine Biology</span>
+                  <span class="tag">Ocean Studies</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Management</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">JRF / Institute Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>PU PhD Entrance Test + Interview</strong>
+                  Department-wise test and interview. NET/JRF/GATE holders eligible for direct interview.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.pondiuni.edu.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.pondiuni.edu.in/admissions" class="link-btn" target="_blank">🎓 Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Tezpur University</div>
+                  <div class="inst-city">Tezpur, Assam</div>
+                  <div class="inst-type">Central University</div>
+                </td>
+                <td>
+                  <span class="tag">Molecular Biology</span>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Food Technology</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Chemical Sciences</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">JRF / Inst. Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>Tezpur University PhD Entrance</strong>
+                  Written test + interview per school. NET/GATE/JRF qualifiers get relaxation in written test.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.tezu.ernet.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.tezu.ernet.in/admission/phd" class="link-btn" target="_blank">🎓 PhD Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+            </tbody>
+          </table>
+        </div>
+      
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- 2. NITs -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="category-divider"><span>🔩 National Institutes of Technology (NITs)</span></div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Institute &amp; Location</th>
+                <th>Key PhD Disciplines</th>
+                <th>Stipend / Fellowship</th>
+                <th>Admission Route</th>
+                <th>Official Links</th>
+              </tr>
+            </thead>
+            <tbody>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">NIT Trichy</div>
+                  <div class="inst-city">Tiruchirappalli, Tamil Nadu</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Chemical Engineering</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Mathematics</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">GATE / CSIR / TF</div>
+                </td>
+                <td class="route-note">
+                  <strong>GATE Score + PI Interview</strong>
+                  GATE qualified preferred; Teaching Fellowship (TF) available for non-GATE candidates who clear departmental interview.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.nitt.edu/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.nitt.edu/home/academics/admissions/phd/" class="link-btn" target="_blank">🎓 PhD Programme</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">NIT Warangal</div>
+                  <div class="inst-city">Warangal, Telangana</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Chemical Engineering</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Materials Science</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Mathematics</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">GATE / NET / TF</div>
+                </td>
+                <td class="route-note">
+                  <strong>GATE/NET Score + Interview</strong>
+                  GATE/NET qualified candidates preferred. Teaching Fellowship scheme for sponsored/non-GATE candidates.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.nitw.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.nitw.ac.in/page/?url=/PhD" class="link-btn" target="_blank">🎓 PhD Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">NIT Rourkela</div>
+                  <div class="inst-city">Rourkela, Odisha</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology &amp; Medical Engineering</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Life Sciences</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Mathematics</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">GATE / CSIR-NET / TF</div>
+                </td>
+                <td class="route-note">
+                  <strong>GATE/NET + Research Proposal + PI Interview</strong>
+                  Shortlisting via GATE/NET. Non-qualified applicants considered under Teaching Fellowship route.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://nitrkl.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://nitrkl.ac.in/Academic/Admission" class="link-btn" target="_blank">🎓 Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">NIT Calicut</div>
+                  <div class="inst-city">Kozhikode, Kerala</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Chemical Engineering</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Mathematics</span>
+                  <span class="tag">Physics</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">GATE / NET / TF</div>
+                </td>
+                <td class="route-note">
+                  <strong>GATE/NET Score + Department Interview</strong>
+                  Written qualifying test for candidates without GATE/NET. Teaching Fellowship for eligible non-GATE candidates.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.nitc.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://nitc.ac.in/" class="link-btn" target="_blank">🎓 Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">NIT Surathkal (NITK)</div>
+                  <div class="inst-city">Surathkal, Karnataka</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Chemical Engineering</span>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Physics</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">GATE / NET / Project</div>
+                </td>
+                <td class="route-note">
+                  <strong>GATE/NET + Written Test + Interview</strong>
+                  Project-staff positions also available leading to PhD enrollment via sponsored category.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.nitk.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                  </div>
+                </td>
+              </tr>
+      
+            </tbody>
+          </table>
+        </div>
+      
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- 3. REMAINING IITs -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="category-divider"><span>🔬 More IITs (Not in Vol. 2)</span></div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Institute &amp; Location</th>
+                <th>Key PhD Disciplines</th>
+                <th>Stipend / Fellowship</th>
+                <th>Admission Route</th>
+                <th>Official Links</th>
+              </tr>
+            </thead>
+            <tbody>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">IIT Kharagpur</div>
+                  <div class="inst-city">Kharagpur, West Bengal</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Agricultural &amp; Food Engg</span>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Biomedical Engg</span>
+                </td>
+                <td>
+                  <span class="stipend">₹37k (JRF) / ₹42k (SRF)</span>
+                  <div class="stip-label">GATE / CSIR / PI-funded</div>
+                </td>
+                <td class="route-note">
+                  <strong>GATE Score + Research Proposal + PI Interview</strong>
+                  Oldest IIT; strong project-funded positions in biotech and CS-biology. Cold-emailing PIs highly effective.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.iitkgp.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.iitkgp.ac.in/phd" class="link-btn" target="_blank">🎓 PhD Programme</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">IIT Kanpur</div>
+                  <div class="inst-city">Kanpur, Uttar Pradesh</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Biological Sciences &amp; Bioengineering</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Materials Science</span>
+                </td>
+                <td>
+                  <span class="stipend">₹37k–₹42k</span>
+                  <div class="stip-label">GATE / CSIR / Inst. Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>GATE/CSIR + Written Test + Interview</strong>
+                  Department of Biological Sciences and Bioengineering is a premier destination. Strong bioinformatics research groups.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.iitk.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.iitk.ac.in/doaa/pgadmission.htm" class="link-btn" target="_blank">🎓 PG/PhD Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">IIT Roorkee</div>
+                  <div class="inst-city">Roorkee, Uttarakhand</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Biosciences</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Mathematics</span>
+                </td>
+                <td>
+                  <span class="stipend">₹37k–₹42k</span>
+                  <div class="stip-label">GATE / CSIR / Project</div>
+                </td>
+                <td class="route-note">
+                  <strong>GATE/NET + PI Interaction</strong>
+                  IIT Roorkee is one of the oldest technical institutes. Biotechnology dept well-funded. Project Associate route also available.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.iitr.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.iitr.ac.in/Academics/Admission%20To%20Doctoral%20Programmes.html" class="link-btn" target="_blank">🎓 PhD Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">IIT Guwahati</div>
+                  <div class="inst-city">Guwahati, Assam</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Biosciences &amp; Bioengineering</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Mathematics</span>
+                  <span class="tag">Physics</span>
+                </td>
+                <td>
+                  <span class="stipend">₹37k–₹42k</span>
+                  <div class="stip-label">GATE / CSIR / PI-funded</div>
+                </td>
+                <td class="route-note">
+                  <strong>GATE/NET + Interview</strong>
+                  Biosciences dept offers strong computational bio &amp; drug discovery research. Project Associate positions available.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.iitg.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.iitg.ac.in/acad/admission/" class="link-btn" target="_blank">🎓 Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">IIT Hyderabad</div>
+                  <div class="inst-city">Hyderabad, Telangana</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Biomedical Engineering</span>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Chemical Engineering</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">AI &amp; ML in Biology</span>
+                </td>
+                <td>
+                  <span class="stipend">₹37k–₹42k</span>
+                  <div class="stip-label">GATE / CSIR / Inst. Grant</div>
+                </td>
+                <td class="route-note">
+                  <strong>GATE/NET + Research Statement + Interview</strong>
+                  Young but rapidly growing IIT. Strong interdisciplinary projects in biomedical AI and genomics.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://iith.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://iith.ac.in/academics/phd/" class="link-btn" target="_blank">🎓 PhD Programme</a>
+                  </div>
+                </td>
+              </tr>
+      
+            </tbody>
+          </table>
+        </div>
+      
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- 4. AIIMS & MEDICAL UNIVERSITIES -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="category-divider"><span>🏥 AIIMS &amp; Medical / Health Science Universities</span></div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Institute &amp; Location</th>
+                <th>Key PhD Disciplines</th>
+                <th>Stipend / Fellowship</th>
+                <th>Admission Route</th>
+                <th>Official Links</th>
+              </tr>
+            </thead>
+            <tbody>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">AIIMS New Delhi</div>
+                  <div class="inst-city">New Delhi</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Biophysics</span>
+                  <span class="tag">Microbiology</span>
+                  <span class="tag">Pharmacology</span>
+                  <span class="tag">Pathology</span>
+                  <span class="tag">Anatomy</span>
+                  <span class="tag">Physiology</span>
+                  <span class="tag">Molecular Medicine</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">DBT / ICMR / AIIMS JRF</div>
+                </td>
+                <td class="route-note">
+                  <strong>AIIMS PhD Entrance Exam</strong>
+                  AIIMS conducts its own PhD entrance test per department. ICMR-JRF and DBT-JRF holders often get direct interview. Highly competitive.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.aiims.edu/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.aiimsexams.ac.in/" class="link-btn" target="_blank">🎓 Exam/Admission Portal</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">AIIMS Bhopal / Jodhpur / Patna / Bhubaneswar / Rishikesh / Raipur / Nagpur / Gorakhpur</div>
+                  <div class="inst-city">Multiple Cities, Pan India</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Microbiology</span>
+                  <span class="tag">Pharmacology</span>
+                  <span class="tag">Community Medicine</span>
+                  <span class="tag">Pathology</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">ICMR / DBT / Inst. Grant</div>
+                </td>
+                <td class="route-note">
+                  <strong>Individual AIIMS PhD Entrance Exams</strong>
+                  Each new AIIMS conducts its own entrance or uses AIIMS Delhi's exam. ICMR-JRF qualifiers get priority.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.aiimsbhopal.edu.in/" class="link-btn" target="_blank">🏠 AIIMS Bhopal</a>
+                    <a href="https://www.aiimsjodhpur.edu.in/" class="link-btn" target="_blank">🏠 AIIMS Jodhpur</a>
+                    <a href="https://aiimspatna.edu.in/" class="link-btn" target="_blank">🏠 AIIMS Patna</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">PGIMER Chandigarh</div>
+                  <div class="inst-city">Chandigarh</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Medical Microbiology</span>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Immunopathology</span>
+                  <span class="tag">Pharmacology</span>
+                  <span class="tag">Experimental Medicine</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">ICMR / DBT JRF</div>
+                </td>
+                <td class="route-note">
+                  <strong>PGIMER PhD Entrance Test</strong>
+                  PGIMER conducts its own national entrance exam for PhD admissions in basic sciences and clinical departments.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://pgimer.edu.in/" class="link-btn" target="_blank">🏠 Website</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">SCTIMST (Sree Chitra)</div>
+                  <div class="inst-city">Thiruvananthapuram, Kerala</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Biomedical Technology</span>
+                  <span class="tag">Biomaterials</span>
+                  <span class="tag">Cardiovascular Technology</span>
+                  <span class="tag">Achutha Menon Centre (Public Health)</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">DBT / Inst. Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>SCTIMST PhD Entrance</strong>
+                  Unique institute for biomedical tech research. Written test + interview. DBT-JRF holders get advantage.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.sctimst.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.sctimst.ac.in/About%20SCTIMST/Academics/Research%20Programmes/" class="link-btn" target="_blank">🎓 Research Programmes</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">NIMHANS</div>
+                  <div class="inst-city">Bengaluru, Karnataka</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Neurosciences</span>
+                  <span class="tag">Psychiatric Genetics</span>
+                  <span class="tag">Molecular Neurobiology</span>
+                  <span class="tag">Clinical Psychology</span>
+                  <span class="tag">Neuroimaging</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">ICMR / DBT / Inst. Grant</div>
+                </td>
+                <td class="route-note">
+                  <strong>NIMHANS PhD Entrance Exam</strong>
+                  Own entrance test for research scholars. ICMR / DBT JRF qualifiers preferred. India's top neuro-psychiatry research hub.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://nimhans.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.nimhans.ac.in/academics/research-programmes/ph-d-programme/" class="link-btn" target="_blank">🎓 PhD Programme</a>
+                  </div>
+                </td>
+              </tr>
+      
+            </tbody>
+          </table>
+        </div>
+      
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- 5. AGRICULTURE & VETERINARY UNIVERSITIES -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="category-divider"><span>🌾 Agriculture, Veterinary &amp; Allied Science Universities</span></div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Institute &amp; Location</th>
+                <th>Key PhD Disciplines</th>
+                <th>Stipend / Fellowship</th>
+                <th>Admission Route</th>
+                <th>Official Links</th>
+              </tr>
+            </thead>
+            <tbody>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">IARI (Indian Agricultural Research Institute)</div>
+                  <div class="inst-city">New Delhi</div>
+                  <div class="inst-type">Deemed University (ICAR)</div>
+                </td>
+                <td>
+                  <span class="tag">Genetics &amp; Plant Breeding</span>
+                  <span class="tag">Agricultural Biotechnology</span>
+                  <span class="tag">Molecular Biology</span>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Plant Biochemistry</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">ICAR-JRF / SRF</div>
+                </td>
+                <td class="route-note">
+                  <strong>ICAR-AIEEA-PhD Entrance</strong>
+                  IARI admits through ICAR's All India Entrance Exam for Admission (AIEEA). ICAR-JRF holders get stipend; others self-fund.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.iari.res.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.iari.res.in/index.php?option=com_content&view=article&id=1059&Itemid=895" class="link-btn" target="_blank">🎓 PhD Admission Info</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">NDRI (National Dairy Research Institute)</div>
+                  <div class="inst-city">Karnal, Haryana</div>
+                  <div class="inst-type">Deemed University (ICAR)</div>
+                </td>
+                <td>
+                  <span class="tag">Dairy Microbiology</span>
+                  <span class="tag">Animal Biochemistry</span>
+                  <span class="tag">Dairy Technology</span>
+                  <span class="tag">Animal Genetics</span>
+                </td>
+                <td>
+                  <span class="stipend">₹25k–₹31k</span>
+                  <div class="stip-label">ICAR-JRF / SRF</div>
+                </td>
+                <td class="route-note">
+                  <strong>ICAR-AIEEA Entrance Exam</strong>
+                  Admission through ICAR national entrance. Unique PhD tracks in dairy science and animal biology.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.ndri.res.in/" class="link-btn" target="_blank">🏠 Website</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">GBPUAT (G.B. Pant University of Agriculture &amp; Technology)</div>
+                  <div class="inst-city">Pantnagar, Uttarakhand</div>
+                  <div class="inst-type">State Agricultural University</div>
+                </td>
+                <td>
+                  <span class="tag">Genetics &amp; Plant Breeding</span>
+                  <span class="tag">Plant Pathology</span>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Molecular Biology</span>
+                  <span class="tag">Entomology</span>
+                </td>
+                <td>
+                  <span class="stipend">₹25k–₹31k</span>
+                  <div class="stip-label">ICAR-JRF / State</div>
+                </td>
+                <td class="route-note">
+                  <strong>ICAR-AIEEA / State Entrance</strong>
+                  Admitted through ICAR national exam. India's first agriculture university.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.gbpuat.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Tamil Nadu Agricultural University (TNAU)</div>
+                  <div class="inst-city">Coimbatore, Tamil Nadu</div>
+                  <div class="inst-type">State Agricultural University</div>
+                </td>
+                <td>
+                  <span class="tag">Plant Biotechnology</span>
+                  <span class="tag">Agricultural Bioinformatics</span>
+                  <span class="tag">Crop Physiology</span>
+                  <span class="tag">Plant Biochemistry</span>
+                </td>
+                <td>
+                  <span class="stipend">₹25k–₹31k</span>
+                  <div class="stip-label">ICAR / State Scholarship</div>
+                </td>
+                <td class="route-note">
+                  <strong>TNAU PhD Entrance + Interview</strong>
+                  State-level entrance and ICAR AIEEA routes. Dedicated bioinformatics centre for computational plant science.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.tnau.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.tnau.ac.in/admissions/" class="link-btn" target="_blank">🎓 Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+            </tbody>
+          </table>
+        </div>
+      
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- 6. MORE SPECIALIZED / AUTONOMOUS RESEARCH INSTITUTES -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="category-divider"><span>🔬 Specialized Autonomous Research Institutes (Not in Vol. 1–2)</span></div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Institute &amp; Location</th>
+                <th>Key PhD Disciplines</th>
+                <th>Stipend / Fellowship</th>
+                <th>Admission Route</th>
+                <th>Official Links</th>
+              </tr>
+            </thead>
+            <tbody>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">NII (National Institute of Immunology)</div>
+                  <div class="inst-city">New Delhi</div>
+                  <div class="inst-type">DBT Autonomous Institute</div>
+                </td>
+                <td>
+                  <span class="tag">Immunology</span>
+                  <span class="tag">Structural Immunology</span>
+                  <span class="tag">Molecular Medicine</span>
+                  <span class="tag">Infection Biology</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">DBT / CSIR JRF</div>
+                </td>
+                <td class="route-note">
+                  <strong>NII-DBT PhD Entrance</strong>
+                  NII admits PhD students through DBT-JRF exam or its own written test + PI interview. Top immunology institute in India.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.nii.res.in/" class="link-btn" target="_blank">🏠 Website</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">NISER (National Institute of Science Education &amp; Research)</div>
+                  <div class="inst-city">Bhubaneswar, Odisha</div>
+                  <div class="inst-type">DAE Autonomous Institute</div>
+                </td>
+                <td>
+                  <span class="tag">Biology</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Mathematics</span>
+                  <span class="tag">Computer Science</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">DAE / Inst. Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>NISER PhD Entrance + Interview</strong>
+                  NISER admits through its own entrance exam (JEST / GAT-B) + interview. Strong biology and interdisciplinary research groups.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.niser.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.niser.ac.in/?c=mscphd" class="link-btn" target="_blank">🎓 PhD Programme</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">INST (Institute of Nano Science &amp; Technology)</div>
+                  <div class="inst-city">Mohali, Punjab</div>
+                  <div class="inst-type">DST Autonomous Institute</div>
+                </td>
+                <td>
+                  <span class="tag">Nanobiotechnology</span>
+                  <span class="tag">Nanomedicine</span>
+                  <span class="tag">Biosensors</span>
+                  <span class="tag">Molecular Nanotechnology</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">DST / CSIR JRF</div>
+                </td>
+                <td class="route-note">
+                  <strong>INST PhD Entrance + PI Interview</strong>
+                  DST-funded institute under AcSIR. Admission via CSIR-NET / written test + interview. Strong interdisciplinary PhD tracks.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.inst.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.inst.ac.in/careers" class="link-btn" target="_blank">🎓 Opportunities</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">IICB (Indian Institute of Chemical Biology)</div>
+                  <div class="inst-city">Kolkata, West Bengal</div>
+                  <div class="inst-type">CSIR Institute</div>
+                </td>
+                <td>
+                  <span class="tag">Chemical Biology</span>
+                  <span class="tag">Microbiology</span>
+                  <span class="tag">Structural Biology</span>
+                  <span class="tag">Cell Biology</span>
+                  <span class="tag">Computational Biology</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">CSIR JRF / SRF</div>
+                </td>
+                <td class="route-note">
+                  <strong>CSIR-NET + AcSIR Enrollment</strong>
+                  PhD via AcSIR. CSIR-NET qualified. Strong computational biology and drug discovery groups.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.iicb.res.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.iicb.res.in/en/research" class="link-btn" target="_blank">🎓 Research Info</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">IIIM Jammu (CSIR-IIIM)</div>
+                  <div class="inst-city">Jammu, J&amp;K</div>
+                  <div class="inst-type">CSIR Institute</div>
+                </td>
+                <td>
+                  <span class="tag">Ethnopharmacology</span>
+                  <span class="tag">Natural Product Chemistry</span>
+                  <span class="tag">Medicinal Plant Biology</span>
+                  <span class="tag">Microbial Biotechnology</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">CSIR JRF / SRF</div>
+                </td>
+                <td class="route-note">
+                  <strong>CSIR-NET + AcSIR</strong>
+                  Unique natural products and ethnopharmacology focus. PhD via AcSIR enrollment.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://iiim.res.in/" class="link-btn" target="_blank">🏠 Website</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">InStem (Institute for Stem Cell Science &amp; Regenerative Medicine)</div>
+                  <div class="inst-city">Bengaluru, Karnataka</div>
+                  <div class="inst-type">DBT Autonomous Institute</div>
+                </td>
+                <td>
+                  <span class="tag">Stem Cell Biology</span>
+                  <span class="tag">Regenerative Medicine</span>
+                  <span class="tag">Developmental Biology</span>
+                  <span class="tag">Organoids</span>
+                  <span class="tag">Computational Genomics</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹37k</span>
+                  <div class="stip-label">DBT JRF / Inst. Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>InStem PhD Entrance + PI Interview</strong>
+                  InStem admits via its own exam or DBT-JRF route. Closely affiliated with NCBS. Joint research programmes possible.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.instem.res.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.instem.res.in/phd-programme" class="link-btn" target="_blank">🎓 PhD Programme</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">NIPGR (National Institute of Plant Genome Research)</div>
+                  <div class="inst-city">New Delhi</div>
+                  <div class="inst-type">DBT Autonomous Institute</div>
+                </td>
+                <td>
+                  <span class="tag">Plant Genomics</span>
+                  <span class="tag">Functional Genomics</span>
+                  <span class="tag">Plant-Microbe Interaction</span>
+                  <span class="tag">Computational Plant Biology</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">DBT JRF / CSIR</div>
+                </td>
+                <td class="route-note">
+                  <strong>NIPGR-DBT PhD Entrance + Interview</strong>
+                  NIPGR conducts entrance exam or accepts DBT-JRF. Premier plant genome research institute.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.nipgr.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.nipgr.ac.in/careers/vacancies_latest.php" class="link-btn" target="_blank">🎓 Opportunities</a>
+                  </div>
+                </td>
+              </tr>
+      
+            </tbody>
+          </table>
+        </div>
+      
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- 7. STATE UNIVERSITIES -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="category-divider"><span>🏫 Prominent State Universities</span></div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Institute &amp; Location</th>
+                <th>Key PhD Disciplines</th>
+                <th>Stipend / Fellowship</th>
+                <th>Admission Route</th>
+                <th>Official Links</th>
+              </tr>
+            </thead>
+            <tbody>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Savitribai Phule Pune University (SPPU)</div>
+                  <div class="inst-city">Pune, Maharashtra</div>
+                  <div class="inst-type">State University</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Mathematics</span>
+                  <span class="tag">Computer Science</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">UGC / DBT / State</div>
+                </td>
+                <td class="route-note">
+                  <strong>SPPU PhD Entrance Test + PI Interview</strong>
+                  One of India's largest research universities. NET/JRF holders get direct interview. Bioinformatics department well-established.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.unipune.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.unipune.ac.in/dept/science/bioinformatics/default.aspx" class="link-btn" target="_blank">🎓 Bioinformatics Dept</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">University of Calcutta</div>
+                  <div class="inst-city">Kolkata, West Bengal</div>
+                  <div class="inst-type">State University</div>
+                </td>
+                <td>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Botany</span>
+                  <span class="tag">Zoology</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Mathematics</span>
+                  <span class="tag">Computer Science</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">UGC JRF / State</div>
+                </td>
+                <td class="route-note">
+                  <strong>CU PhD Entrance Test + Interview</strong>
+                  India's oldest university. Department-wise entrance test and viva. NET/JRF preferred; state fellowship available.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.caluniv.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.caluniv.ac.in/academic/PhD-Admission.html" class="link-btn" target="_blank">🎓 PhD Admission</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Osmania University</div>
+                  <div class="inst-city">Hyderabad, Telangana</div>
+                  <div class="inst-type">State University</div>
+                </td>
+                <td>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Botany</span>
+                  <span class="tag">Microbiology</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Computer Science</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">UGC / State Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>OU PhD Entrance (OSET) + Interview</strong>
+                  Osmania conducts state-level PhD entrance. NET/JRF qualifiers directly interview-eligible.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.osmania.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.osmania.ac.in/academics/phd.htm" class="link-btn" target="_blank">🎓 PhD Info</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Anna University</div>
+                  <div class="inst-city">Chennai, Tamil Nadu</div>
+                  <div class="inst-type">State University (Technical)</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Chemical Engineering</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Information Technology</span>
+                </td>
+                <td>
+                  <span class="stipend">₹28k–₹35k</span>
+                  <div class="stip-label">GATE / UGC-NET / Inst.</div>
+                </td>
+                <td class="route-note">
+                  <strong>Anna University PhD Entrance + Interview</strong>
+                  State technical university with strong biotech and bioinformatics schools. GATE/NET qualification preferred.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.annauniv.edu/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://coe1.annauniv.edu/admission/PhD_Notification.php" class="link-btn" target="_blank">🎓 PhD Notifications</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Madurai Kamaraj University (MKU)</div>
+                  <div class="inst-city">Madurai, Tamil Nadu</div>
+                  <div class="inst-type">State University</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Microbiology</span>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Plant Biology</span>
+                </td>
+                <td>
+                  <span class="stipend">₹28k–₹31k</span>
+                  <div class="stip-label">UGC / DST / State</div>
+                </td>
+                <td class="route-note">
+                  <strong>MKU PhD Entrance Test + PI Interview</strong>
+                  MKU has a dedicated School of Biological Sciences. NET/JRF holders eligible for direct interview.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.mkudde.org/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://mkuniversity.ac.in/new/admission" class="link-btn" target="_blank">🎓 Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Panjab University</div>
+                  <div class="inst-city">Chandigarh</div>
+                  <div class="inst-type">State University</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Microbiology</span>
+                  <span class="tag">Chemistry</span>
+                  <span class="tag">Physics</span>
+                  <span class="tag">Computer Science &amp; Applications</span>
+                </td>
+                <td>
+                  <span class="stipend">₹31k–₹35k</span>
+                  <div class="stip-label">UGC JRF / State</div>
+                </td>
+                <td class="route-note">
+                  <strong>PU-CET-PhD / Departmental Test + Interview</strong>
+                  Panjab University has strong life sciences and chemistry departments. NET/JRF holders get relaxation.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://puchd.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://puchd.ac.in/admissions.php" class="link-btn" target="_blank">🎓 Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+            </tbody>
+          </table>
+        </div>
+      
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- 8. IIMs, NLUs & MANAGEMENT / LAW (For FPM / PhD) -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="category-divider"><span>📊 IIMs (FPM) &amp; National Law Universities (PhD / LLD)</span></div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Institute &amp; Location</th>
+                <th>PhD / FPM Disciplines</th>
+                <th>Stipend / Fellowship</th>
+                <th>Admission Route</th>
+                <th>Official Links</th>
+              </tr>
+            </thead>
+            <tbody>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">IIM Ahmedabad</div>
+                  <div class="inst-city">Ahmedabad, Gujarat</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Management (FPM)</span>
+                  <span class="tag">Organisational Behaviour</span>
+                  <span class="tag">Finance</span>
+                  <span class="tag">Marketing</span>
+                  <span class="tag">Operations</span>
+                  <span class="tag">Economics</span>
+                </td>
+                <td>
+                  <span class="stipend">₹35k–₹50k</span>
+                  <div class="stip-label">IIM-A FPM Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>FPM Entrance (CAT/GMAT/GRE) + Interview</strong>
+                  Fellow Programme in Management (FPM) = PhD equivalent. Fully funded with monthly stipend + tuition waiver.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.iima.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.iima.ac.in/academics/phd" class="link-btn" target="_blank">🎓 PhD Programme</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">IIM Bangalore / Calcutta / Lucknow / Kozhikode (and others)</div>
+                  <div class="inst-city">Pan India</div>
+                  <div class="inst-type">Institute of National Importance</div>
+                </td>
+                <td>
+                  <span class="tag">Management (FPM)</span>
+                  <span class="tag">Strategy</span>
+                  <span class="tag">Quantitative Methods</span>
+                  <span class="tag">Behavioural Sciences</span>
+                </td>
+                <td>
+                  <span class="stipend">₹35k–₹50k</span>
+                  <div class="stip-label">IIM FPM Stipend</div>
+                </td>
+                <td class="route-note">
+                  <strong>FPM Entrance — CAT/GMAT/GRE + Research Proposal + PI</strong>
+                  Each IIM independently runs FPM. All are fully funded doctoral programmes equivalent to PhD in management.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.iimb.ac.in/programmes/doctoral-programme" class="link-btn" target="_blank">🎓 IIM-B PhD</a>
+                    <a href="https://www.iimcal.ac.in/programs/doctoral" class="link-btn" target="_blank">🎓 IIM-C Doctoral</a>
+                    <a href="https://www.iiml.ac.in/" class="link-btn" target="_blank">🎓 IIM-L Website</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">NLSIU Bangalore / NALSAR Hyderabad / NLU Delhi</div>
+                  <div class="inst-city">Pan India</div>
+                  <div class="inst-type">National Law University</div>
+                </td>
+                <td>
+                  <span class="tag">Constitutional Law</span>
+                  <span class="tag">IP &amp; Technology Law</span>
+                  <span class="tag">International Law</span>
+                  <span class="tag">Regulatory Studies</span>
+                  <span class="tag">Legal Philosophy</span>
+                </td>
+                <td>
+                  <span class="stipend">₹28k–₹35k</span>
+                  <div class="stip-label">UGC / Inst. Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>NLU PhD / LL.D. Entrance + Interview</strong>
+                  Each NLU runs its own PhD entrance for law and interdisciplinary research. NET (Law) qualifiers preferred.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.nls.ac.in/programme/ph-d-law/" class="link-btn" target="_blank">🎓 NLSIU PhD</a>
+                    <a href="https://www.nalsar.ac.in/admission" class="link-btn" target="_blank">🎓 NALSAR Admission</a>
+                    <a href="https://nationallawuniversitydelhi.in/" class="link-btn" target="_blank">🎓 NLU Delhi Admission</a>
+                  </div>
+                </td>
+              </tr>
+      
+            </tbody>
+          </table>
+        </div>
+      
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!-- 9. MORE PRIVATE / DEEMED — MISSING FROM VOL. 1 -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="category-divider"><span>🏢 Additional Private &amp; Deemed Universities (Not in Vol. 1)</span></div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Institute &amp; Location</th>
+                <th>Key PhD Disciplines</th>
+                <th>Stipend / Fellowship</th>
+                <th>Admission Route</th>
+                <th>Official Links</th>
+              </tr>
+            </thead>
+            <tbody>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Kalinga Institute of Industrial Technology (KIIT)</div>
+                  <div class="inst-city">Bhubaneswar, Odisha</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Biomedical Engineering</span>
+                </td>
+                <td>
+                  <span class="stipend">₹18k–₹28k</span>
+                  <div class="stip-label">RA / TA Stipend</div>
+                </td>
+                <td class="route-note">
+                  <strong>KIIT PhD Entrance Test + Interview</strong>
+                  KIIT conducts its own PhD entrance. No mandatory NET/GATE. Large campus with dedicated School of Biotechnology.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://kiit.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://kiit.ac.in/phd-admissions" class="link-btn" target="_blank">🎓 PhD Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Saveetha Institute of Medical &amp; Technical Sciences (SIMATS)</div>
+                  <div class="inst-city">Chennai, Tamil Nadu</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Clinical Research</span>
+                  <span class="tag">Dental Research</span>
+                  <span class="tag">Pharmaceutical Sciences</span>
+                  <span class="tag">Molecular Medicine</span>
+                </td>
+                <td>
+                  <span class="stipend">₹15k–₹25k</span>
+                  <div class="stip-label">RA / University Grant</div>
+                </td>
+                <td class="route-note">
+                  <strong>SIMATS Internal PhD Entrance</strong>
+                  Internal test + interview; NET not mandatory. Known for high publication output and dental/medical research.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.saveetha.com/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.saveetha.com/simats-phd-program/" class="link-btn" target="_blank">🎓 PhD Programme</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Bharati Vidyapeeth (Deemed University)</div>
+                  <div class="inst-city">Pune, Maharashtra</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Pharmacy</span>
+                  <span class="tag">Medicine</span>
+                  <span class="tag">Social Sciences</span>
+                </td>
+                <td>
+                  <span class="stipend">₹18k–₹25k</span>
+                  <div class="stip-label">RA / Internal Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>BVDU PhD Entrance + Interview</strong>
+                  Internal written test and interview. Active bioinformatics and pharmacy research groups.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.bvuniversity.edu.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.bvuniversity.edu.in/research-programmes" class="link-btn" target="_blank">🎓 PhD Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">D.Y. Patil University</div>
+                  <div class="inst-city">Navi Mumbai / Pune, Maharashtra</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Pharmacy</span>
+                  <span class="tag">Medicine</span>
+                </td>
+                <td>
+                  <span class="stipend">₹15k–₹25k</span>
+                  <div class="stip-label">RA / University Grant</div>
+                </td>
+                <td class="route-note">
+                  <strong>DYP Internal PhD Entrance + Interview</strong>
+                  PhD through internal entrance. Strong medical and pharma research groups. No mandatory NET/GATE.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.dpu.edu.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.dpu.edu.in/phd-programme.php" class="link-btn" target="_blank">🎓 PhD Programme</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Siksha 'O' Anusandhan University (SOA)</div>
+                  <div class="inst-city">Bhubaneswar, Odisha</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Pharmacy</span>
+                  <span class="tag">Computer Science</span>
+                </td>
+                <td>
+                  <span class="stipend">₹18k–₹25k</span>
+                  <div class="stip-label">RA / TA Stipend</div>
+                </td>
+                <td class="route-note">
+                  <strong>SOA PhD Internal Entrance + Interview</strong>
+                  Internal test and interview. Research funding available through PI grants. No mandatory NET/GATE.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.soa.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.soa.ac.in/phd-programme" class="link-btn" target="_blank">🎓 PhD Info</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Graphic Era University</div>
+                  <div class="inst-city">Dehradun, Uttarakhand</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Biotechnology</span>
+                  <span class="tag">Computer Science</span>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Applied Sciences</span>
+                </td>
+                <td>
+                  <span class="stipend">₹15k–₹22k</span>
+                  <div class="stip-label">TA / RA</div>
+                </td>
+                <td class="route-note">
+                  <strong>GEU Internal PhD Entrance + Interview</strong>
+                  Own entrance test. No NET/GATE required. Good for candidates in North India seeking affordable PhD routes.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.geu.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                  </div>
+                </td>
+              </tr>
+      
+            </tbody>
+          </table>
+        </div>
+      
+      </div>
+    </section>
+
+    <section>
+      <div class="source-divider"><strong>2. index 2.html</strong><span>Private Institute Bioinformatics Research Guide</span></div>
+      <div class="container">
+      
+        <header class="hero">
+          <div class="hero-badge">🏛️ Private Universities · India · 2025–26</div>
+          <div class="hero-title">🧬 Private Institute Bioinformatics Research Guide</div>
+        </header>
+      
+        <div class="section-label">📋 Master Reference Table — All Private Institutes</div>
+      
+        <div class="table-wrapper private-guide-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Institute &amp; Location</th>
+                <th>Core Research Areas</th>
+                <th>Without NET / JRF?</th>
+                <th>Stipend Profile</th>
+                <th>Selection Route / Fellowship Notes</th>
+                <th>Official Resource Links</th>
+              </tr>
+            </thead>
+            <tbody>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">BITS Pilani</div>
+                  <div class="inst-city">Pilani (Raj.) &middot; Goa &middot; Hyderabad</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Computational Biology</span>
+                  <span class="tag">Structural Bioinformatics</span>
+                  <span class="tag">Systems Biology</span>
+                  <span class="tag">Drug Design</span>
+                </td>
+                <td><span class="badge badge-yes">Yes</span></td>
+                <td>
+                  <span class="stipend">Rs 25k-35k</span>
+                  <div class="stip-label">TA / Internal Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>BITS Research Fellowship (BRF)</strong>
+                  Custom entrance test + interview for PhD admissions. Teaching Assistantship fallback available for MSc holders without external qualifications.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.bits-pilani.ac.in/#tab_admissions_1" class="link-btn" target="_blank">Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Amity University</div>
+                  <div class="inst-city">Noida, UP (+ Multiple Campuses)</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Genomics</span>
+                  <span class="tag">Molecular Modelling</span>
+                  <span class="tag">Translational Research</span>
+                </td>
+                <td><span class="badge badge-yes">Yes</span></td>
+                <td>
+                  <span class="stipend">Rs 20k-31k</span>
+                  <div class="stip-label">URF / RA Stipend</div>
+                </td>
+                <td class="route-note">
+                  <strong>University Research Fellowship (URF)</strong>
+                  Amity runs internal PhD entrance exams. MSc holders can qualify via interview for University Research Fellowship.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.amity.edu/" class="link-btn" target="_blank">Website</a>
+                    <a href="https://www.amity.edu/phd/" class="link-btn" target="_blank">PhD Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">VIT University</div>
+                  <div class="inst-city">Vellore, Tamil Nadu (+ Chennai, Bhopal, AP)</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Structural Biology</span>
+                  <span class="tag">Computational Drug Discovery</span>
+                  <span class="tag">Cancer Genomics</span>
+                  <span class="tag">Proteomics</span>
+                </td>
+                <td><span class="badge badge-yes">Yes</span></td>
+                <td>
+                  <span class="stipend">Rs 20k-30k</span>
+                  <div class="stip-label">RA / JRF (PI-funded)</div>
+                </td>
+                <td class="route-note">
+                  <strong>VITEEE-Ph.D. / Direct PI Route</strong>
+                  VIT runs separate internal aptitude + interview. No GATE/NET mandate for admission.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.vit.ac.in/" class="link-btn" target="_blank">Website</a>
+                    <a href="https://vit.ac.in/files/prospectus/VITREE_Information_Brochure.pdf" class="link-btn" target="_blank">VITREE Brochure</a>
+                    <a href="https://vit.ac.in/admissions/research" class="link-btn" target="_blank">Research Admissions</a>
+                    <a href="https://admissions.vit.ac.in/phdapplication/login?utm_source=V3R7F4P8&utm_campaign=phdjuly2026" class="link-btn" target="_blank">PhD Application Login</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Thapar Institute of Engineering &amp; Technology</div>
+                  <div class="inst-city">Patiala, Punjab</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Computational Biology</span>
+                  <span class="tag">Molecular Simulation</span>
+                  <span class="tag">Biomedical Engineering</span>
+                </td>
+                <td><span class="badge badge-yes">Yes</span></td>
+                <td>
+                  <span class="stipend">Rs 22k-31k</span>
+                  <div class="stip-label">TA / PI-Funded</div>
+                </td>
+                <td class="route-note">
+                  <strong>Thapar PhD Internal Screening</strong>
+                  Department screening is through written test + interview. Teaching Assistantships are offered to selected PhD scholars.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.thapar.edu/" class="link-btn" target="_blank">Website</a>
+                    <a href="https://www.thapar.edu/admissions" class="link-btn" target="_blank">Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Manipal Academy of Higher Education (MAHE)</div>
+                  <div class="inst-city">Manipal, Karnataka</div>
+                  <div class="inst-type">Deemed University (Category I)</div>
+                </td>
+                <td>
+                  <span class="tag">Structural Bioinformatics</span>
+                  <span class="tag">Cancer Biology</span>
+                  <span class="tag">Drug Discovery</span>
+                  <span class="tag">NGS Data Analysis</span>
+                </td>
+                <td><span class="badge badge-yes">Yes</span></td>
+                <td>
+                  <span class="stipend">Rs 20k-31k</span>
+                  <div class="stip-label">Institute Fellowship / RA</div>
+                </td>
+                <td class="route-note">
+                  <strong>MAHE PhD Entrance + Interview</strong>
+                  Manipal conducts its own entrance exam and interview. No external NET/GATE requirement for admission.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://manipal.edu/" class="link-btn" target="_blank">Website</a>
+                    <a href="https://www.manipal.edu/mu/academics/phd.html" class="link-btn" target="_blank">PhD Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Ashoka University</div>
+                  <div class="inst-city">Sonipat, Haryana</div>
+                  <div class="inst-type">Private University</div>
+                </td>
+                <td>
+                  <span class="tag">Quantitative Biology</span>
+                  <span class="tag">Computational Neuroscience</span>
+                  <span class="tag">Systems Biology</span>
+                  <span class="tag">Genomics</span>
+                </td>
+                <td><span class="badge badge-yes">Yes</span></td>
+                <td>
+                  <span class="stipend">Rs 30k-40k</span>
+                  <div class="stip-label">PhD Fellowship (competitive)</div>
+                </td>
+                <td class="route-note">
+                  <strong>Ashoka PhD Biology Fellowship</strong>
+                  Ashoka funds selected PhD scholars through institutional fellowships. Direct application through the PhD portal is recommended.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.ashoka.edu.in/" class="link-btn" target="_blank">Website</a>
+                    <a href="https://www.ashoka.edu.in/phd/" class="link-btn" target="_blank">PhD Programme</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Shiv Nadar University</div>
+                  <div class="inst-city">Greater Noida, UP</div>
+                  <div class="inst-type">Private University</div>
+                </td>
+                <td>
+                  <span class="tag">Structural Biology</span>
+                  <span class="tag">Molecular Modelling</span>
+                  <span class="tag">Biochemistry</span>
+                  <span class="tag">Synthetic Biology</span>
+                </td>
+                <td><span class="badge badge-yes">Yes</span></td>
+                <td>
+                  <span class="stipend">Rs 28k-36k</span>
+                  <div class="stip-label">SNU Fellowship / RA</div>
+                </td>
+                <td class="route-note">
+                  <strong>SNU PhD Internal Admission</strong>
+                  Department of Life Sciences offers PhD fellowships via internal written exam + interview.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://snu.edu.in/" class="link-btn" target="_blank">Website</a>
+                    <a href="https://shivnadaruniversity.nopaperforms.com/ph-d-application-form" class="link-btn" target="_blank">PhD Application Form</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">SRM Institute of Science &amp; Technology</div>
+                  <div class="inst-city">Kattankulathur, Tamil Nadu</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Protein Engineering</span>
+                  <span class="tag">Genomics</span>
+                  <span class="tag">Drug Target Identification</span>
+                </td>
+                <td><span class="badge badge-yes">Yes</span></td>
+                <td>
+                  <span class="stipend">Rs 18k-28k</span>
+                  <div class="stip-label">RA / TA Stipend</div>
+                </td>
+                <td class="route-note">
+                  <strong>SRMIST Internal PhD Entrance</strong>
+                  SRM conducts its own PhD entrance + research proposal evaluation. NET/GATE not mandatory.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.srmist.edu.in/" class="link-btn" target="_blank">Website</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Symbiosis International University (SIU)</div>
+                  <div class="inst-city">Pune, Maharashtra</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Computational Biology</span>
+                  <span class="tag">Medical Genomics</span>
+                  <span class="tag">Molecular Docking</span>
+                  <span class="tag">Bioinformatics Tools Dev</span>
+                </td>
+                <td><span class="badge badge-yes">Yes</span></td>
+                <td>
+                  <span class="stipend">Rs 20k-28k</span>
+                  <div class="stip-label">SIU Internal Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>Symbiosis PhD Entrance Test (SET)</strong>
+                  SIU runs Symbiosis Entrance Test for PhD admissions. In the SIU programmes link, select Doctoral from the drop-down.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.siu.edu.in/" class="link-btn" target="_blank">Website</a>
+                    <a href="https://scri.siu.edu.in/" class="link-btn" target="_blank">SCRI</a>
+                    <a href="https://www.siu.edu.in/programmes/" class="link-btn" target="_blank">Programmes - Select Doctoral</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Lovely Professional University (LPU)</div>
+                  <div class="inst-city">Phagwara, Punjab</div>
+                  <div class="inst-type">Private University</div>
+                </td>
+                <td>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Computational Genomics</span>
+                  <span class="tag">Molecular Biology</span>
+                  <span class="tag">Metagenomics</span>
+                </td>
+                <td><span class="badge badge-yes">Yes</span></td>
+                <td>
+                  <span class="stipend">Rs 18k-25k</span>
+                  <div class="stip-label">RA / PhD Stipend</div>
+                </td>
+                <td class="route-note">
+                  <strong>LPU PhD Internal Route</strong>
+                  LPU offers PhD admissions via its own entrance test and personal interview.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.lpu.in/" class="link-btn" target="_blank">Website</a>
+                    <a href="https://www.lpu.in/nest/phd/" class="link-btn" target="_blank">PhD Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">Chandigarh University</div>
+                  <div class="inst-city">Mohali, Punjab</div>
+                  <div class="inst-type">Private University (NAAC A+)</div>
+                </td>
+                <td>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Protein Structure Prediction</span>
+                  <span class="tag">Computational Pharmacology</span>
+                  <span class="tag">Microbial Genomics</span>
+                </td>
+                <td><span class="badge badge-yes">Yes</span></td>
+                <td>
+                  <span class="stipend">Rs 18k-28k</span>
+                  <div class="stip-label">CUHPDR / RA</div>
+                </td>
+                <td class="route-note">
+                  <strong>CU-PhD Entrance Test + Interview</strong>
+                  CU runs institution-managed PhD admission. No NET/GATE mandated.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.cgcuniversity.in/phd-admissions?utm_source=bing&utm_medium=bich&utm_campaign=p1_agl_bing_phd_performance_allgeo_bich_generic_2026&utm_campaignid=487674321&utm_adgroupid=1230354917829365&utm_extensionid={extensionid}&utm_content=&utm_matchtype=p&utm_network=o&utm_device=c&utm_keyword=phd&utm_placement=&utm_creativeid=&msclkid=5a0dd33a37b0190ce7c8b92bede817b1&utm_term=phd" class="link-btn" target="_blank">PhD Admission</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">JAIN (Deemed-to-be University)</div>
+                  <div class="inst-city">Bengaluru, Karnataka</div>
+                  <div class="inst-type">Deemed University</div>
+                </td>
+                <td>
+                  <span class="tag">Computational Biology</span>
+                  <span class="tag">Bioinformatics Algorithm Dev</span>
+                  <span class="tag">Molecular Biology</span>
+                  <span class="tag">Environmental Genomics</span>
+                </td>
+                <td><span class="badge badge-yes">Yes</span></td>
+                <td>
+                  <span class="stipend">Rs 18k-25k</span>
+                  <div class="stip-label">TA / University Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>JAIN University Internal PhD Admission</strong>
+                  JAIN University conducts its own PhD Research Entrance Test + PI interview.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.jainuniversity.ac.in/program/phd/doctor-of-philosophy-phd" class="link-btn" target="_blank">PhD Programme</a>
+                    <a href="https://www.jainuniversity.ac.in/program/post-doctoral/post-doctoral-fellowship" class="link-btn" target="_blank">Post-Doctoral Fellowship</a>
+                  </div>
+                </td>
+              </tr>
+      
+              <tr>
+                <td>
+                  <div class="inst-name">O.P. Jindal Global University</div>
+                  <div class="inst-city">Sonipat, Haryana</div>
+                  <div class="inst-type">Private University</div>
+                </td>
+                <td>
+                  <span class="tag">Health Data Science</span>
+                  <span class="tag">Computational Epidemiology</span>
+                  <span class="tag">Bioinformatics (Interdisciplinary)</span>
+                </td>
+                <td><span class="badge badge-partial">Varies</span></td>
+                <td>
+                  <span class="stipend">Rs 25k-35k</span>
+                  <div class="stip-label">JGU Research Fellowship</div>
+                </td>
+                <td class="route-note">
+                  <strong>JGU PhD Fellowship - Direct Admission</strong>
+                  Research fellowships are decided by PI + committee interview.
+                </td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://jgu.edu.in/admissions/?programme=doctoral" class="link-btn" target="_blank">Doctoral Admissions</a>
+                  </div>
+                </td>
+              </tr>
+      
+            </tbody>
+          </table>
+        </div>
+      
+      </div>
+      
+      <footer class="footer">
+        <strong>Private Institute Bioinformatics Research Guide</strong> · Compiled May 2026 · Exclusively for MSc Bioinformatics candidates targeting funded positions at private universities without NET / JRF / GATE.
+      </footer>
+    </section>
+
+    <section>
+      <div class="source-divider"><strong>3. index 3.html</strong><span>Bioinformatics Research Opportunities India</span></div>
+      <div class="container">
+      
+        <header class="hero">
+          <div class="hero-title">🧬 Bioinformatics Research Opportunities India</div>
+          <div class="hero-subtitle">Funded PhD / Project Associate / Research Assistant Opportunities Without NET / JRF / GATE</div>
+        </header>
+      
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Institute & Location</th>
+                <th>Core Research Areas</th>
+                <th>Without NET/JRF?</th>
+                <th>Stipend Profile</th>
+                <th>Best Route / Notes</th>
+                <th>Official Resource Links</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="inst-name">CSIR-CCMB</div>
+                  <div class="inst-city">Hyderabad</div>
+                </td>
+                <td>
+                  <span class="tag">Structural Biology</span>
+                  <span class="tag">Computational Bio</span>
+                  <span class="tag">Genomics</span>
+                  <span class="tag">Proteomics</span>
+                </td>
+                <td><span class="badge badge-yes">✅ Yes</span></td>
+                <td><span class="stipend">₹31k–₹40k</span><br><span style="font-size:0.72rem;color:var(--text-muted)">PA-I / PA-II</span></td>
+                <td>Project Associate → PhD via AcSIR. Active Tier 1 center for AlphaFold structural pipelines.</td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.ccmb.res.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://oldwebsite.ccmb.res.in/Research/Research-Themes" class="link-btn" target="_blank">🔗 Research Themes</a>
+                    <a href="https://ccmb.res.in/announcements/" class="link-btn" target="_blank">🎓 PhD Info</a>
+                    <a href="https://oldwebsite.ccmb.res.in/Careers/Project-Positions" class="link-btn" target="_blank">🔗 Project Positions</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="inst-name">CSIR-IGIB</div>
+                  <div class="inst-city">New Delhi</div>
+                </td>
+                <td>
+                  <span class="tag">Genomics</span>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Structural Bio</span>
+                  <span class="tag">AI / Digital Health</span>
+                </td>
+                <td><span class="badge badge-yes">✅ Yes</span></td>
+                <td><span class="stipend">₹31k–₹40k</span><br><span style="font-size:0.72rem;color:var(--text-muted)">PA-I / SPA</span></td>
+                <td>Hires Project Associates & Senior PA directly via interviews. Strong focus on computational pipelines.</td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.igib.res.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.igib.res.in/?q=EventsCalendar" class="link-btn" target="_blank">📅 Events Calendar</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="inst-name">NCBS-TIFR</div>
+                  <div class="inst-city">Bangalore</div>
+                </td>
+                <td>
+                  <span class="tag">Structural Biology</span>
+                  <span class="tag">Biophysics</span>
+                  <span class="tag">Computational Bio</span>
+                </td>
+                <td><span class="badge badge-partial">⚠️ Partial</span></td>
+                <td><span class="stipend">₹37k+</span><br><span style="font-size:0.72rem;color:var(--text-muted)">PhD + HRA</span></td>
+                <td>Project Associate via direct PI-lab selection. Regular PhD intake requires JGEEBILS exam.</td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.ncbs.res.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.ncbs.res.in/careers" class="link-btn" target="_blank">🔗 Careers Portal</a>
+                    <a href="https://www.ncbs.res.in/academic/admissions" class="link-btn" target="_blank">🎓 PhD Admissions</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="inst-name">RCB</div>
+                  <div class="inst-city">Faridabad</div>
+                </td>
+                <td>
+                  <span class="tag">Structural Biology</span>
+                  <span class="tag">Mol. Medicine</span>
+                  <span class="tag">Systems Biology</span>
+                </td>
+                <td><span class="badge badge-yes">✅ Yes</span></td>
+                <td><span class="stipend">₹31k–₹35k</span><br><span style="font-size:0.72rem;color:var(--text-muted)">JRF / SRF</span></td>
+                <td>JRF project routes & Direct Interview structural bio tracks accessible without external mandates.</td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.rcb.res.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://rcb.res.in/files/2024-10/disha_a_career_resource_indiabioscience.pdf" class="link-btn" target="_blank">📄 Disha Resource</a>
+                    <a href="https://rcb.res.in/rcb-phd-programme-biotechnology" class="link-btn" target="_blank">🎓 PhD Track</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="inst-name">ICGEB</div>
+                  <div class="inst-city">New Delhi</div>
+                </td>
+                <td>
+                  <span class="tag">Genetic Engineering</span>
+                  <span class="tag">Drug Discovery</span>
+                  <span class="tag">Structural Bio</span>
+                </td>
+                <td><span class="badge badge-yes">✅ Yes</span></td>
+                <td><span class="stipend">₹31k–₹40k</span><br><span style="font-size:0.72rem;color:var(--text-muted)">Project base</span></td>
+                <td>International lab environments. Funded project positions directly open to MSc applicants.</td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.icgeb.org/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.icgeb.org/fellowship/" class="link-btn" target="_blank">🔗 Fellowships</a>
+                    <a href="https://www.icgeb.org/grants/" class="link-btn" target="_blank">🎓 Grants Info</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="inst-name">TIFR</div>
+                  <div class="inst-city">Mumbai</div>
+                </td>
+                <td>
+                  <span class="tag">Computational Bio</span>
+                  <span class="tag">Chemical Biology</span>
+                  <span class="tag">Biophysics</span>
+                </td>
+                <td><span class="badge badge-partial">⚠️ Partial</span></td>
+                <td><span class="stipend">₹37k+</span><br><span style="font-size:0.72rem;color:var(--text-muted)">PhD Tracker</span></td>
+                <td>PI-specific labs accept raw project staff. Main stream admission goes through JGEEBILS.</td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.tifr.res.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.tifr.res.in/maincampus/careers.php" class="link-btn" target="_blank">🔗 Campus Jobs</a>
+                    <a href="https://www.tifr.res.in/maincampus/study_at_tifr.php" class="link-btn" target="_blank">🎓 Study Programs</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="inst-name">IISc</div>
+                  <div class="inst-city">Bangalore</div>
+                </td>
+                <td>
+                  <span class="tag">Structural Biology</span>
+                  <span class="tag">Systems Biology</span>
+                  <span class="tag">Biochemistry</span>
+                </td>
+                <td><span class="badge badge-partial">⚠️ Partial</span></td>
+                <td><span class="stipend">₹25k–₹40k</span><br><span style="font-size:0.72rem;color:var(--text-muted)">Contractual</span></td>
+                <td>Contractual Project Associate entries. Cold-emailing PIs in Molecular Biophysics is highly effective.</td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://iisc.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://iisc.ac.in/careers/post-doctoral-fellowship/" class="link-btn" target="_blank">🎓 Postdoc/PhD</a>
+                    <a href="https://admissions.iisc.ac.in/" class="link-btn" target="_blank">🎓 Admissions</a>
+                    <a href="https://iisc.ac.in/careers/" class="link-btn" target="_blank">🔗 Career Openings</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="inst-name">IIT Madras</div>
+                  <div class="inst-city">Chennai</div>
+                </td>
+                <td>
+                  <span class="tag">Bioinformatics</span>
+                  <span class="tag">Protein Engineering</span>
+                  <span class="tag">Drug Design</span>
+                </td>
+                <td><span class="badge badge-yes">✅ Yes (Proj.)</span></td>
+                <td><span class="stipend">₹25k–₹35k</span><br><span style="font-size:0.72rem;color:var(--text-muted)">PI Funded</span></td>
+                <td>Hires Research Assistants & Project staff into the School of Biosciences without demanding GATE.</td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.iitm.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://www.iitm.ac.in/careers/post-doctoral-opportunities" class="link-btn" target="_blank">🎓 Research Openings</a>
+                    <a href="https://www.iitm.ac.in/careers/overview" class="link-btn" target="_blank">🔗 Career Overview</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="inst-name">IIT Bombay</div>
+                  <div class="inst-city">Mumbai</div>
+                </td>
+                <td>
+                  <span class="tag">Biosciences</span>
+                  <span class="tag">Biomedical Engg</span>
+                  <span class="tag">Structural Bio</span>
+                </td>
+                <td><span class="badge badge-yes">✅ Yes (Proj.)</span></td>
+                <td><span class="stipend">₹25k–₹35k</span><br><span style="font-size:0.72rem;color:var(--text-muted)">PI Discretion</span></td>
+                <td>Lab-based recruitment drives for specialized toolkits (Python, GROMACS, PyMOL).</td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.iitb.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://acad.iitb.ac.in/admissions/research" class="link-btn" target="_blank">🎓 PhD Portal</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="inst-name">IIT Delhi</div>
+                  <div class="inst-city">New Delhi</div>
+                </td>
+                <td>
+                  <span class="tag">Computational Bio</span>
+                  <span class="tag">Mol. Docking</span>
+                  <span class="tag">Biotechnology</span>
+                </td>
+                <td><span class="badge badge-yes">✅ Yes (Proj.)</span></td>
+                <td><span class="stipend">₹25k–₹35k</span><br><span style="font-size:0.72rem;color:var(--text-muted)">IRD Funded</span></td>
+                <td>Project Staff slots via IRD portal often convert to long-term research trajectories.</td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://home.iitd.ac.in/" class="link-btn" target="_blank">🏠 Website</a>
+                    <a href="https://ird.iitd.ac.in/current-openings" class="link-btn" target="_blank">🔗 IRD Jobs</a>
+                    <a href="https://home.iitd.ac.in/pg-admissions.php" class="link-btn" target="_blank">🎓 PG Admissions</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="inst-name">IISER Network</div>
+                  <div class="inst-city">Pan India</div>
+                </td>
+                <td>
+                  <span class="tag">Interdisciplinary Research</span>
+                  <span class="tag">Systems Modeling</span>
+                </td>
+                <td><span class="badge badge-partial">⚠️ GATE req.</span></td>
+                <td><span class="stipend">₹31k–₹35k</span><br><span style="font-size:0.72rem;color:var(--text-muted)">Institute JRF</span></td>
+                <td>GATE qualified candidates qualify automatically for direct institute fellowship channels.</td>
+                <td>
+                  <div class="link-group">
+                    <a href="https://www.iiserpune.ac.in/research/open-positions" class="link-btn" target="_blank">📍 Pune Openings</a>
+                    <a href="https://www.iiserkol.ac.in/web/admission-details/eyJpdiI6IlZTNjIzQngyeTBoL1JTMHdoeHBLcXc9PSIsInZhbHVlIjoib2Foa1BXbk9Ld1EwR1c5ZkRlQVkwUT09IiwibWFjIjoiMGFiZWYzYmViNGI5Zjc4ZTIzMzczNzZkMWY5MDc5YzE0ZWNkNzEyNWM5YzJmNmM4ODZiODkyNmE4MGIzNDkxMiIsInRhZyI6IiJ9" class="link-btn" target="_blank">📍 Kolkata PhD</a>
+                    <a href="https://www.iisermohali.ac.in/academics/phd-program" class="link-btn" target="_blank">📍 Mohali PhD</a>
+                    <a href="https://www.iiserb.ac.in/doaa/admission" class="link-btn" target="_blank">📍 Bhopal Info</a>
+                    <a href="https://www.iisertvm.ac.in/pages/sponsored_fellowships_procedure" class="link-btn" target="_blank">📍 TVM Fellowships</a>
+                    <a href="https://www.iisertirupati.ac.in/admission-phd/" class="link-btn" target="_blank">📍 Tirupati Admin</a>
+                    <a href="https://www.iiserbpr.ac.in/page/view/sponsored_projects" class="link-btn" target="_blank">📍 Berhampur Proj</a>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      
+        <div class="bottom-grid">
+          
+          <div class="info-card">
+            <h3>🌐 Core Aggregators & Job Portals</h3>
+            <ul class="portal-list">
+              <li class="portal-item">
+                <strong>IndiaBioscience Jobs:</strong>
+                <a href="https://indiabioscience.org/jobs" target="_blank">indiabioscience.org/jobs</a>
+              </li>
+              <li class="portal-item">
+                <strong>CSIR Recruitment Central:</strong>
+                <a href="https://www.csir.res.in/en" target="_blank">csir.res.in/en</a>
+              </li>
+              <li class="portal-item">
+                <strong>AcSIR Central Registration Portal (Mandatory for CSIR PhD):</strong>
+                <a href="https://www.acsir.res.in" target="_blank">acsir.res.in</a>
+              </li>
+              <li class="portal-item">
+                <strong>DBT India Announcements:</strong>
+                <a href="https://dbt.gov.in/" target="_blank">dbt.gov.in</a>
+              </li>
+            </ul>
+          </div>
+      
+          <div class="info-card">
+            <h3>💡 Actionable Strategy Guidelines</h3>
+            <div class="tip-item">
+              <strong>📧 Direct Lab Cold-Emailing:</strong> For IIT/IISc positions, explicitly drop your CV & tool mastery highlights (Python, R, GROMACS, PyMOL) directly to target faculty inboxes. Many positions roll out via this path before hitting open advertisement loops.
+            </div>
+            <div class="tip-item">
+              <strong>🔄 Project Associate Pathway:</strong> Start as an un-flagged Project Associate-I inside CSIR units to steady your pipeline, then seamlessly cross-register into AcSIR tracks internally.
+            </div>
+          </div>
+      
+        </div>
+      
+      </div>
+      
+      <div class="bottom-grid">
+        <div class="info-card">
+          <h3>🌐 Key PhD Admission Portals &amp; Aggregators</h3>
+          <ul class="portal-list">
+            <li class="portal-item">
+              <strong>NTA — CUET-PhD (Central Universities):</strong>
+              <a href="https://cuet.nta.nic.in/" target="_blank">cuet.nta.nic.in</a>
+            </li>
+            <li class="portal-item">
+              <strong>ICAR-AIEEA (Agriculture Universities):</strong>
+              <a href="https://icar.nta.ac.in/" target="_blank">icar.nta.ac.in</a>
+            </li>
+            <li class="portal-item">
+              <strong>ICMR-JRF (Medical / Health Sciences):</strong>
+              <a href="https://icmr.gov.in/" target="_blank">icmr.gov.in</a>
+            </li>
+            <li class="portal-item">
+              <strong>DBT-JRF (Biotech &amp; Life Sciences):</strong>
+              <a href="https://www.dbtjrf.gov.in/" target="_blank">dbtjrf.gov.in</a>
+            </li>
+            <li class="portal-item">
+              <strong>UGC-NET (Humanities, Social Sci, Sciences):</strong>
+              <a href="https://ugcnet.nta.ac.in/" target="_blank">ugcnet.nta.ac.in</a>
+            </li>
+            <li class="portal-item">
+              <strong>GATE (Engineering &amp; Science for NITs/IITs):</strong>
+              <a href="https://gate2026.iitg.ac.in/" target="_blank">gate2026.iitg.ac.in</a>
+            </li>
+            <li class="portal-item">
+              <strong>IndiaBioscience Jobs &amp; PhD Listings:</strong>
+              <a href="https://indiabioscience.org/jobs" target="_blank">indiabioscience.org/jobs</a>
+            </li>
+            <li class="portal-item">
+              <strong>Scholarships / Positions Portal (Govt.):</strong>
+              <a href="https://www.buddy4study.com/" target="_blank">buddy4study.com</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>💡 Strategy Notes for This Volume</h3>
+          <div class="tip-item">
+            <strong>🏛️ Central University Route:</strong>
+            Most Central Universities (DU, JNU, BHU, Allahabad, UoH) now accept CUET-PhD conducted by NTA. A single application + exam can qualify you for multiple universities simultaneously. NET/JRF holders typically skip the written test and go directly to interview.
+          </div>
+          <div class="tip-item">
+            <strong>🔩 NIT Teaching Fellowship:</strong>
+            NITs offer Teaching Fellowship (TF) for candidates without GATE/NET. This is a significant opportunity — TF scholars assist in teaching labs in exchange for a stipend while pursuing PhD. Worth applying even without a qualifying score.
+          </div>
+          <div class="tip-item">
+            <strong>🏥 ICMR-JRF for Medical Institutes:</strong>
+            For AIIMS, PGIMER, NIMHANS, and SCTIMST, ICMR-JRF is the most useful qualification. It opens direct entry to biomedical PhD positions. The exam is held annually and covers life sciences, biomedical topics.
+          </div>
+          <div class="tip-item">
+            <strong>🌾 ICAR for Agriculture Universities:</strong>
+            A single ICAR-AIEEA-PhD score is accepted across all SAUs (State Agriculture Universities) and ICAR institutes. ICAR-JRF provides stipend; without it, you can still be admitted but must arrange funding.
+          </div>
+          <div class="tip-item">
+            <strong>📊 IIM FPM — Hidden Gem:</strong>
+            IIM Fellow Programmes (FPM) are fully funded PhD-equivalent programmes with generous stipends (₹35k–₹50k/month). Non-MBA candidates with strong academic profiles can apply directly with CAT / GMAT / GRE scores.
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <strong>India Bioinformatics Research Guide</strong> · Compiled May 2026 · Built exclusively for quick tracking without centralized navigation loops.
+      </footer>
+    </section>
+  </div>
+  <script>
+    (function () {
+      document.querySelectorAll('.table-wrapper table').forEach(function (table) {
+        const headers = Array.from(table.querySelectorAll('thead th')).map(function (header) {
+          return header.textContent.trim();
+        });
+
+        table.querySelectorAll('tbody tr').forEach(function (row) {
+          Array.from(row.cells).forEach(function (cell, index) {
+            cell.dataset.label = headers[index] || '';
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
